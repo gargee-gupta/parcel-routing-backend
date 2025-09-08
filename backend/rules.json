@@ -1,0 +1,20 @@
+{
+  "departments": [
+    {
+      "name": "Insurance",
+      "rule": "value > 1000"
+    },
+    {
+      "name": "Mail",
+      "rule": "weight <= 1"
+    },
+    {
+      "name": "Regular",
+      "rule": "1 < weight <= 10"
+    },
+    {
+      "name": "Heavy",
+      "rule": "weight > 20"
+    }
+  ]
+}
